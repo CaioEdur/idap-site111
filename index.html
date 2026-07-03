@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IDAP — Instituto de Direito Administrativo Paulista</title>
+  <meta name="description" content="O IDAP é uma associação que promove o aprimoramento, o debate qualificado e a reflexão acadêmica em Direito Administrativo no Brasil.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+  <div class="site">
+
+    <!-- 1. Navigation -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="#" class="nav__logo" aria-label="IDAP — Página inicial">
+          <img src="assets/icons/logo-idap.svg" alt="IDAP" width="121" height="47">
+        </a>
+        <nav class="nav__links" aria-label="Menu principal">
+          <a href="#instituto" class="nav__link nav__link--active">O instituto</a>
+          <a href="#atuacao" class="nav__link">Atuação</a>
+          <a href="#tradicao" class="nav__link">Origem</a>
+          <a href="#governança" class="nav__link">Governança</a>
+          <a href="#eventos" class="nav__link">Eventos</a>
+          <a href="#cursos" class="nav__link">Cursos</a>
+          <a href="#publicacoes" class="nav__link">Biblioteca</a>
+          <a href="#contato" class="nav__link">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 2. Hero -->
+    <section class="hero" id="hero">
+      <video class="hero__video" autoplay muted loop playsinline>
+        <source src="assets/home/Video IDAP.mp4" type="video/mp4">
+      </video>
+      <div class="hero__overlay-dark" aria-hidden="true"></div>
+      <div class="hero__overlay-gradient" aria-hidden="true"></div>
+      <div class="hero__content">
+        <h1 class="hero__title">Um espaço dedicado ao estudo e ao desenvolvimento do Direito Administrativo</h1>
+        <p class="hero__subtitle">O IDAP é uma associação que promove o aprimoramento, o debate qualificado e a reflexão acadêmica em Direito Administrativo no Brasil.</p>
+        <div class="hero__cta-wrap">
+          <a href="#instituto" class="link-cta">
+            CONHEÇA O INSTITUTO
+            <svg width="14" height="19" viewBox="0 0 14 19" fill="none" aria-hidden="true"><path d="M7 0L7 17M7 17L1 11M7 17L13 11" stroke="#FCF9F8" stroke-width="2"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. O Instituto -->
+    <section class="instituto" id="instituto">
+      <div class="container">
+        <div class="instituto__grid">
+          <div class="instituto__left">
+            <p class="section-label instituto__label">Desde 1984</p>
+            <h2 class="section-title instituto__title">O Instituto</h2>
+            <hr class="section-divider instituto__divider">
+          </div>
+          <div class="instituto__right">
+            <p class="instituto__lead">O Instituto de Direito Administrativo Paulista (IDAP) é uma associação sem fins lucrativos, constituída em 1984 pelo Professor Celso Antônio Bandeira de Mello e seus alunos da Pós-Graduação da PUC-SP.</p>
+            <div class="instituto__columns">
+              <p class="instituto__text">O instituto tem por finalidade contribuir para o aprimoramento do Estado Democrático de Direito, da defesa da soberania nacional, da cidadania, da dignidade da pessoa humana, dos valores sociais do trabalho e da livre iniciativa, bem como da moralidade e probidade das ações governamentais.</p>
+              <p class="instituto__text">Com atuação de alcance nacional, o IDAP promove estudos, pesquisas, congressos, cursos, publicações e debates voltados ao desenvolvimento do Direito Administrativo e ao aprimoramento da administração pública brasileira.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Nossa Atuação -->
+    <section class="atuacao" id="atuacao">
+      <div class="container">
+        <div class="atuacao__header">
+          <h2 class="section-title">Nossa atuação</h2>
+          <p class="section-label">Compromisso com o Direito Administrativo</p>
+        </div>
+        <div class="atuacao__grid">
+          <article class="atuacao-card atuacao-card--1">
+            <svg class="atuacao-card__icon" width="32" height="22" viewBox="0 0 32 22" fill="currentColor" aria-hidden="true"><rect width="32" height="3" rx="1"/><rect y="9" width="24" height="3" rx="1"/><rect y="18" width="32" height="3" rx="1"/></svg>
+            <div class="atuacao-card__body">
+              <h3 class="atuacao-card__title">Estudos e Pesquisas</h3>
+              <p class="atuacao-card__desc">Produção de estudos jurídicos, sociais e econômicos voltados ao aperfeiçoamento da atuação administrativa.</p>
+            </div>
+          </article>
+          <article class="atuacao-card atuacao-card--2">
+            <svg class="atuacao-card__icon atuacao-card__icon--yellow" width="32" height="16" viewBox="0 0 32 16" fill="currentColor" aria-hidden="true"><rect width="32" height="3" rx="1"/><rect y="6" width="20" height="3" rx="1"/><rect y="12" width="28" height="3" rx="1"/></svg>
+            <div class="atuacao-card__body">
+              <h3 class="atuacao-card__title">Congressos e Eventos</h3>
+              <p class="atuacao-card__desc">Realização de congressos, seminários, palestras e encontros voltados ao debate qualificado do Direito Administrativo.</p>
+            </div>
+          </article>
+          <article class="atuacao-card atuacao-card--3">
+            <svg class="atuacao-card__icon" width="32" height="24" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><rect width="32" height="3" rx="1"/><rect y="10" width="28" height="3" rx="1"/><rect y="20" width="20" height="3" rx="1"/></svg>
+            <div class="atuacao-card__body">
+              <h3 class="atuacao-card__title">Cursos e treinamentos</h3>
+              <p class="atuacao-card__desc">Capacitação de instituições, agentes públicos e profissionais interessados no Direito Administrativo.</p>
+            </div>
+          </article>
+          <article class="atuacao-card atuacao-card--4">
+            <svg class="atuacao-card__icon" width="32" height="22" viewBox="0 0 32 22" fill="currentColor" aria-hidden="true"><rect width="32" height="3" rx="1"/><rect y="9" width="28" height="3" rx="1"/><rect y="18" width="24" height="3" rx="1"/></svg>
+            <div class="atuacao-card__body">
+              <h3 class="atuacao-card__title">Publicações</h3>
+              <p class="atuacao-card__desc">Edição e divulgação de revistas, artigos, obras jurídicas e conteúdos acadêmicos especializados.</p>
+            </div>
+          </article>
+          <article class="atuacao-card atuacao-card--5">
+            <svg class="atuacao-card__icon" width="29" height="20" viewBox="0 0 29 20" fill="currentColor" aria-hidden="true"><rect width="29" height="3" rx="1"/><rect y="8" width="22" height="3" rx="1"/><rect y="16" width="29" height="3" rx="1"/></svg>
+            <div class="atuacao-card__body">
+              <h3 class="atuacao-card__title">Atuação Institucional</h3>
+              <p class="atuacao-card__desc">Colaboração com o Poder Público no aperfeiçoamento da ordem jurídica, inclusive por meio de pareceres técnicos e atuação institucional em processos judiciais.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Origem e Tradição -->
+    <section class="tradicao" id="tradicao">
+      <div class="container">
+        <div class="tradicao__grid">
+          <div class="tradicao__image-wrap">
+            <div class="tradicao__border-deco" aria-hidden="true"></div>
+            <img class="tradicao__image" src="assets/home/Tradition.png" alt="Tradição acadêmica do IDAP">
+          </div>
+          <div class="tradicao__content">
+            <h2 class="section-title">Uma tradição acadêmica</h2>
+            <p class="tradicao__text">O Instituto de Direito Administrativo Paulista nasceu a partir da reunião de ex-alunos do Professor Celso Antônio Bandeira de Mello, provenientes dos cursos de especialização e mestrado em Direito Administrativo da Pontifícia Universidade Católica de São Paulo (PUC-SP). Esse ambiente acadêmico, marcado pela reflexão crítica e pelo aprofundamento teórico do Direito Administrativo, deu origem ao instituto e orienta até hoje sua atuação na promoção do debate jurídico qualificado e no desenvolvimento da administração pública brasileira.</p>
+            <div class="tradicao__highlight">
+              <span class="tradicao__dot" aria-hidden="true"></span>
+              <p class="tradicao__highlight-text">PUC-SP — Direito Administrativo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Fundador -->
+    <section class="fundador" id="fundador">
+      <div class="container">
+        <div class="fundador__grid">
+          <div class="fundador__photo-wrap">
+            <!-- placeholder: assets/images/celso-bandeira.jpg -->
+            <img class="fundador__photo" src="assets/home/celso-bandeira.png" alt="Celso Antônio Bandeira de Mello">
+            <div class="fundador__caption">
+              <p class="fundador__name">Celso Antônio Bandeira de Mello</p>
+              <p class="fundador__role">Professor</p>
+            </div>
+          </div>
+          <div class="fundador__content">
+            <p class="section-label section-label--yellow fundador__label">O legado</p>
+            <h2 class="section-title section-title--light fundador__title">Uma vida dedicada ao Direito</h2>
+            <p class="fundador__text">Celso Antônio Bandeira de Mello é um dos mais influentes juristas brasileiros na área do Direito Administrativo. Professor titular da Pontifícia Universidade Católica de São Paulo (PUC-SP) e autor de obras amplamente difundidas no meio jurídico, contribuiu de forma decisiva para a formação de gerações de estudiosos e profissionais da área.</p>
+            <blockquote class="fundador__quote">Sua produção acadêmica consolidou importantes fundamentos da doutrina administrativa no Brasil e influenciou profundamente o desenvolvimento do pensamento jurídico na área.</blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Governança -->
+    <section class="governança" id="governança">
+      <div class="container">
+        <div class="governança__header">
+          <div class="governança__title-group">
+            <h2 class="section-title">Governança</h2>
+          </div>
+          <hr class="section-divider section-divider--dark">
+        </div>
+
+        <div class="governança__selector">
+          <button type="button" class="governança__selector-toggle section-label section-label--muted" aria-expanded="false" aria-haspopup="listbox" aria-controls="governança-selector-menu" id="governança-selector-button">
+            <span class="governança__selector-label">Gestão 2023—2026</span>
+            <span class="governança__selector-icon" aria-hidden="true"></span>
+          </button>
+          <ul class="governança__selector-menu" id="governança-selector-menu" role="listbox" aria-labelledby="governança-selector-button" hidden>
+            <li role="presentation">
+              <button type="button" class="governança__selector-option governança__selector-option--active section-label section-label--muted" role="option" aria-selected="true" data-gestao="2023">Gestão 2023—2026</button>
+            </li>
+            <li role="presentation">
+              <button type="button" class="governança__selector-option section-label section-label--muted" role="option" aria-selected="false" data-gestao="2027">Gestão 2027–2029</button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="governança__carousel-viewport">
+          <div class="governança__carousel-panel governança__carousel-panel--active" data-gestao-panel="2023" aria-hidden="false">
+            <div class="governança__carousel-wrap">
+              <button type="button" class="governança__carousel-nav governança__carousel-nav--prev" aria-label="Membro anterior" data-carousel-prev="team-carousel">
+                <svg width="7" height="12" viewBox="0 0 7 12" fill="none" aria-hidden="true"><path d="M6 1L1 6L6 11" stroke="#00181E" stroke-width="2"/></svg>
+              </button>
+              <div class="carousel" id="team-carousel" aria-label="Membros da equipe — Gestão 2023—2026">
+                <article class="carousel__item team-card team-card--expanded">
+                  <img class="team-card__photo" src="assets/govern/André.presidente.png" alt="André Luiz Freire" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Presidente</p>
+                  <div class="team-card__name">
+                    <span>André Luiz Freire</span>
+                    <span class="team-card__arrow" aria-hidden="true"></span>
+                  </div>
+                  <p class="team-card__bio">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                  <a href="#" class="link-cta link-cta--dark">CONHEÇA MAIS</a>
+                </article>
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/govern/Fernanda.voz.png" alt="Fernanda Ghiuro Valentini Fritoli" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Vice-presidente</p>
+                  <div class="team-card__name"><span>Fernanda Ghiuro Valentini Fritoli</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/govern/Augusto.dir.png" alt="Augusto Neves Dal Pozzo" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Diretores</p>
+                  <div class="team-card__name"><span>Augusto Neves Dal Pozzo</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/govern/Francisco.dir.png" alt="Francisco Octávio Almeida Prado Filho" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Diretores</p>
+                  <div class="team-card__name"><span>Francisco Octávio Almeida Prado Filho</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/govern/Maria.dir.png" alt="Maria Virgínia Nabuco do Amaral Nasser" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Diretores</p>
+                  <div class="team-card__name"><span>Maria Virgínia Nabuco do Amaral Nasser</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+              </div>
+              <button type="button" class="governança__carousel-nav governança__carousel-nav--next" aria-label="Próximo membro" data-carousel-next="team-carousel">
+                <svg width="7" height="12" viewBox="0 0 7 12" fill="none" aria-hidden="true"><path d="M1 1L6 6L1 11" stroke="#00181E" stroke-width="2"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="governança__carousel-panel" data-gestao-panel="2027" aria-hidden="true" inert>
+            <div class="governança__carousel-wrap">
+              <button type="button" class="governança__carousel-nav governança__carousel-nav--prev" aria-label="Membro anterior" data-carousel-prev="team-carousel-next">
+                <svg width="7" height="12" viewBox="0 0 7 12" fill="none" aria-hidden="true"><path d="M6 1L1 6L6 11" stroke="#00181E" stroke-width="2"/></svg>
+              </button>
+              <div class="carousel" id="team-carousel-next" aria-label="Membros da equipe — Gestão 2027–2029">
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/team/celso-conselho.jpg" alt="Celso Antônio Bandeira de Mello" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Conselho Deliberativo</p>
+                  <div class="team-card__name"><span>Celso Antônio Bandeira de Mello</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/team/weida.jpg" alt="Weida Zancaner Bandeira de Mello" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Conselho Deliberativo</p>
+                  <div class="team-card__name"><span>Weida Zancaner Bandeira de Mello</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/team/IMG_5177.jpg" alt="Carolina Zancaner Zocku" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Conselho Deliberativo</p>
+                  <div class="team-card__name"><span>Carolina Zancaner Zocku</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/team/IMG_5216.jpg" alt="Maurício Garcia Pallares Zockun" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Conselho Deliberativo</p>
+                  <div class="team-card__name"><span>Maurício Garcia Pallares Zockun</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+                <article class="carousel__item team-card">
+                  <img class="team-card__photo" src="assets/team/IMG_5216.jpg" alt="Maurício Garcia Pallares Zockun" onerror="this.src='assets/team/placeholder.svg'">
+                  <p class="team-card__role">Conselho Deliberativo</p>
+                  <div class="team-card__name"><span>Maurício Garcia Pallares Zockun</span><span class="team-card__arrow" aria-hidden="true"></span></div>
+                </article>
+              </div>
+              <button type="button" class="governança__carousel-nav governança__carousel-nav--next" aria-label="Próximo membro" data-carousel-next="team-carousel-next">
+                <svg width="7" height="12" viewBox="0 0 7 12" fill="none" aria-hidden="true"><path d="M1 1L6 6L1 11" stroke="#00181E" stroke-width="2"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Eventos Intro -->
+    <section class="eventos-intro">
+      <div class="container">
+        <div class="eventos-intro__content">
+          <h2 class="section-title eventos-intro__title" id="eventos">Eventos</h2>
+          <p class="eventos-intro__text">O IDAP promove congressos, seminários, palestras e encontros acadêmicos voltados à reflexão crítica e ao debate qualificado de temas relevantes do Direito Administrativo e da administração pública.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Eventos List -->
+    <section class="eventos">
+      <div class="container">
+        <div class="eventos__filter-bar">
+          <div class="tabs" role="tablist" aria-label="Filtrar eventos">
+            <button class="tab tab--active" role="tab" aria-selected="true" data-tab="realizados">Eventos realizados</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="futuros">Eventos futuros</button>
+          </div>
+          <div class="filter-input">
+            <input type="search" class="filter-input__field" placeholder="Filtrar por ano/nome" aria-label="Filtrar eventos por ano ou nome">
+            <svg class="filter-input__icon" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 12L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="eventos__carousel-wrap">
+          <div class="carousel" id="events-carousel" aria-label="Eventos">
+            <article class="event-card">
+              <div class="event-card__grid">
+                <div class="event-card__content">
+                  <div class="event-card__icon-wrap"><span class="event-card__icon" aria-hidden="true"></span></div>
+                  <h3 class="event-card__title">XXXII Congresso Brasileiro de Direito Administrativo</h3>
+                  <p class="event-card__desc">Entenda os principais eixos temáticos do nosso próximo encontro, focado em parcerias público-privadas e novos marcos regulatórios.</p>
+                  <div class="event-card__footer">
+                    <time class="event-card__date" datetime="2018-09-19">19/09/2018</time>
+                    <a href="#" class="btn btn--primary">SABER MAIS <svg width="9" height="9" viewBox="0 0 9 9" fill="none" aria-hidden="true"><path d="M1 8L8 1M8 1H2M8 1V7" stroke="#001E00" stroke-width="1.5"/></svg></a>
+                  </div>
+                </div>
+                <div class="event-card__image-wrap">
+                  <img class="event-card__image" src="assets/images/event-architecture.svg" alt="XXXII Congresso Brasileiro de Direito Administrativo">
+                  <div class="event-card__image-gradient" aria-hidden="true"></div>
+                  <button class="btn--carousel" aria-label="Próximo evento" data-carousel-next="events-carousel">
+                    <svg width="7" height="12" viewBox="0 0 7 12" fill="none" aria-hidden="true"><path d="M1 1L6 6L1 11" stroke="#00181E" stroke-width="2"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="event-card">
+              <div class="event-card__grid">
+                <div class="event-card__content">
+                  <div class="event-card__icon-wrap"><span class="event-card__icon" aria-hidden="true"></span></div>
+                  <h3 class="event-card__title">XXXII Congresso Brasileiro de Direito Administrativo</h3>
+                  <p class="event-card__desc">Entenda os principais eixos temáticos do nosso próximo encontro, focado em parcerias público-privadas e novos marcos regulatórios.</p>
+                  <div class="event-card__footer">
+                    <time class="event-card__date" datetime="2018-09-19">19/09/2018</time>
+                    <a href="#" class="btn btn--primary">SABER MAIS <svg width="9" height="9" viewBox="0 0 9 9" fill="none" aria-hidden="true"><path d="M1 8L8 1M8 1H2M8 1V7" stroke="#001E00" stroke-width="1.5"/></svg></a>
+                  </div>
+                </div>
+                <div class="event-card__image-wrap">
+                  <img class="event-card__image" src="assets/images/event-architecture.svg" alt="Evento IDAP">
+                  <div class="event-card__image-gradient" aria-hidden="true"></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Cursos -->
+    <section class="cursos" id="cursos">
+      <div class="container">
+        <div class="cursos__header">
+          <h2 class="section-title section-title--light cursos__title">Atividades &amp; Cursos</h2>
+          <p class="cursos__desc">O IDAP promove cursos e treinamentos voltados à capacitação de agentes públicos, instituições e profissionais interessados no Direito Administrativo. Os programas podem ser estruturados de forma personalizada, de acordo com as necessidades específicas de cada organização.</p>
+        </div>
+        <div class="cursos__filter">
+          <div class="filter-input">
+            <input type="search" class="filter-input__field" placeholder="Filtrar por temas" aria-label="Filtrar cursos por temas">
+            <svg class="filter-input__icon" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 12L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="cursos__list">
+          <article class="curso-card">
+            <div class="curso-card__left">
+              <div class="curso-card__date">
+                <span class="curso-card__day">15</span>
+                <span class="curso-card__month">Mar</span>
+              </div>
+              <div class="curso-card__info">
+                <span class="badge">Presencial</span>
+                <h3 class="curso-card__title">Nova Lei de Licitações: Implementação Prática</h3>
+              </div>
+            </div>
+            <div class="curso-card__right">
+              <span class="curso-card__cta-text">Solicitar informações sobre treinamentos</span>
+              <button class="btn btn--icon" aria-label="Solicitar informações">
+                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true"><path d="M1 14L14 1M14 1H4M14 1V11" stroke="#1B1C1C" stroke-width="1.5"/></svg>
+              </button>
+            </div>
+          </article>
+          <article class="curso-card">
+            <div class="curso-card__left">
+              <div class="curso-card__date">
+                <span class="curso-card__day">8</span>
+                <span class="curso-card__month">Jun</span>
+              </div>
+              <div class="curso-card__info">
+                <span class="badge">Presencial</span>
+                <h3 class="curso-card__title">XVIII Congresso Paulista de Direito Administrativo</h3>
+              </div>
+            </div>
+            <div class="curso-card__right">
+              <span class="curso-card__cta-text">Solicitar informações sobre treinamentos</span>
+              <button class="btn btn--icon" aria-label="Solicitar informações">
+                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true"><path d="M1 14L14 1M14 1H4M14 1V11" stroke="#1B1C1C" stroke-width="1.5"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Publicações -->
+    <section class="publicacoes" id="publicacoes">
+      <div class="container container--narrow">
+        <h2 class="section-title publicacoes__title">Publicações</h2>
+        <div class="publicacoes__grid">
+          <article class="book-card">
+            <div class="book-card__cover-wrap">
+              <img class="book-card__cover" src="assets/images/book-rtdp.svg" alt="Revista RTDP">
+              <div class="book-card__overlay"><span class="book-card__overlay-btn">Ver detalhes</span></div>
+            </div>
+            <p class="book-card__category">Livro</p>
+            <h3 class="book-card__title">Introdução ao Estudo do Direito</h3>
+            <p class="book-card__desc">Edição Especial: Parcerias Público-Privadas</p>
+          </article>
+          <article class="book-card">
+            <div class="book-card__cover-wrap">
+              <img class="book-card__cover" src="assets/images/lava.livro.png" alt="Lava a jato">
+              <div class="book-card__overlay"><span class="book-card__overlay-btn">Ver detalhes</span></div>
+            </div>
+            <p class="book-card__category">Livros e capítulos</p>
+            <h3 class="book-card__title">Lava a jato: o interesse público entre punitivismo e desgovernança</h3>
+            <p class="book-card__desc">Aquilo que a Lava a Jato buscou combater</p>
+          </article>
+          <article class="book-card">
+            <div class="book-card__cover-wrap">
+              <img class="book-card__cover" src="assets/images/direito.livro.png" alt="Direito Público Digital">
+              <div class="book-card__overlay"><span class="book-card__overlay-btn">Ver detalhes</span></div>
+            </div>
+            <p class="book-card__category">Artigos</p>
+            <h3 class="book-card__title">Direito Público Digital</h3>
+            <p class="book-card__desc">Os artigos tratam de temas relacionadas</p>
+          </article>
+          <article class="book-card">
+            <div class="book-card__cover-wrap">
+              <img class="book-card__cover" src="assets/images/manual.livro.png" alt="Manual de Fundamentos de Direito Público">
+              <div class="book-card__overlay"><span class="book-card__overlay-btn">Ver detalhes</span></div>
+            </div>
+            <p class="book-card__category">Publicações de associados</p>
+            <h3 class="book-card__title">Manual de Fundamentos de Direito Público</h3>
+            <p class="book-card__desc">Oferece uma base sólida para o início dos estudos de Direito Público.</p>
+          </article>
+        </div>
+        <p class="publicacoes__link"><a href="#" class="link-text">Acessar publicações</a></p>
+      </div>
+    </section>
+
+    <!-- 12. Parcerias -->
+    <section class="parcerias" id="parcerias">
+      <!-- placeholder: assets/images/waiting-room.jpg -->
+      <img class="parcerias__bg" src="assets/images/Section.png" alt="" aria-hidden="true">
+      <div class="parcerias__overlay" aria-hidden="true"></div>
+      <div class="parcerias__content">
+        <p class="parcerias__title">O Instituto de Direito Administrativo Paulista (IDAP) acredita que as parcerias são fundamentais para a promoção de suas finalidades institucionais.</p> <br />
+        <p class="parcerias__text">Por isso, a instituição está estruturada para celebrar convênios, acordos de cooperação e intercâmbios culturais e científicos com entidades nacionais e estrangeiras voltadas ao campo jurídico e acadêmico</p> <br />
+        <a href="#contato" class="link-text link-text--light">Entre em contato</a>
+      </div>
+    </section>
+
+    <!-- 13. Contato -->
+    <section class="contato" id="contato">
+      <div class="container container--narrow">
+        <div class="contato__grid">
+          <div class="contato__info">
+            <h2 class="section-title section-title--light">Inicie o Diálogo</h2>
+            <p class="contato__desc">Seja você um representante do setor público, da iniciativa privada ou um acadêmico interessado em nossa produção, estamos prontos para atendê-lo.</p>
+            <div class="contato__items">
+              <div class="contato__item">
+                <svg class="contato__icon" viewBox="0 0 16 20" fill="currentColor" aria-hidden="true"><path d="M8 0C4.13 0 1 3.03 1 6.77c0 4.58 5.4 11.58 6.28 12.72a1 1 0 001.44 0C9.6 18.35 15 11.35 15 6.77 15 3.03 11.87 0 8 0zm0 9.23a3 3 0 110-6 3 3 0 010 6z"/></svg>
+                <address>Alameda Santos, 1800, 10º andar, conjunto 101<br>Cerqueira César — São Paulo/SP CEP 01418-102</address>
+              </div>
+              <div class="contato__item">
+                <svg class="contato__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="15" cy="5" r="1" fill="currentColor"/></svg>
+                <span>@institutodedireitoadmpaulista</span>
+              </div>
+              <div class="contato__item">
+                <svg class="contato__icon" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M3 1h3l1.2 3.6a1 1 0 01-.3 1l-1.8 1.4a12 12 0 005.5 5.5l1.4-1.8a1 1 0 011-.3L17 12v3a2 2 0 01-2 2A15 15 0 011 1a2 2 0 012-2z"/></svg>
+                <span>+55 (11) 00000-0000</span>
+              </div>
+              <div class="contato__item">
+                <svg class="contato__icon" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M4 6h10M4 9h10M4 12h6" stroke="currentColor" stroke-width="1.5"/></svg>
+                <span>Instituto de Direito Administrativo Paulista - IDAP</span>
+              </div>
+            </div>
+          </div>
+          <div class="contato__form-wrap">
+            <form class="form" id="contact-form" novalidate>
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label" for="nome">Nome Completo</label>
+                  <input class="form__input" type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                </div>
+                <div class="form__group">
+                  <label class="form__label" for="email">E-mail Corporativo</label>
+                  <input class="form__input" type="email" id="email" name="email" placeholder="email@empresa.com.br" required>
+                </div>
+              </div>
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label" for="telefone">Telefone</label>
+                  <input class="form__input" type="tel" id="telefone" name="telefone" placeholder="(11) 00000-0000">
+                </div>
+                <div class="form__group">
+                  <label class="form__label" for="instituicao">Nome da instituição</label>
+                  <input class="form__input" type="text" id="instituicao" name="instituicao" placeholder="Sua instituição">
+                </div>
+              </div>
+              <div class="form__group form__group--full">
+                <label class="form__label" for="cargo">Cargo / função</label>
+                <input class="form__input" type="text" id="cargo" name="cargo" placeholder="Seu cargo">
+              </div>
+              <div class="form__group form__group--full">
+                <label class="form__label" for="segmento">Segmento de interesse</label>
+                <select class="form__select" id="segmento" name="segmento">
+                  <option value="publico">Setor Público</option>
+                  <option value="privado">Setor Privado</option>
+                  <option value="academico">Acadêmico</option>
+                </select>
+              </div>
+              <div class="form__group form__group--full">
+                <label class="form__label" for="mensagem">Mensagem</label>
+                <textarea class="form__textarea" id="mensagem" name="mensagem" placeholder="Como podemos ajudar?"></textarea>
+              </div>
+              <button type="submit" class="btn btn--submit">Enviar mensagem</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="#" class="footer__logo" aria-label="IDAP">
+              <img src="assets/icons/logoidaprodape.svg" alt="IDAP" width="160" height="153">
+            </a>
+          </div>
+          <div>
+            <h3 class="footer__heading">Instituto</h3>
+            <nav class="footer__nav" aria-label="Links do instituto">
+              <a href="#atuacao" class="footer__link">Atuação</a>
+              <a href="#tradicao" class="footer__link">Origem</a>
+              <a href="#equipe" class="footer__link">Equipe</a>
+            </nav>
+          </div>
+          <div>
+            <nav class="footer__nav" aria-label="Links de conteúdo">
+              <a href="#eventos" class="footer__link">Eventos</a>
+              <a href="#cursos" class="footer__link">Cursos</a>
+              <a href="#publicacoes" class="footer__link">Biblioteca</a>
+              <a href="#contato" class="footer__link">Contato</a>
+            </nav>
+          </div>
+        </div>
+        <p class="footer__copyright">© 2026 Instituto de Direito Administrativo Paulista.</p>
+      </div>
+    </footer>
+
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
