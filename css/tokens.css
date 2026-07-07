@@ -17,8 +17,9 @@
   --font-serif: "EB Garamond", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
 
-  --container-max: 1420px;
+  --container-max: 1920px;
   --site-max: 1920px;
+  --content-max: 1420px;
 
   --nav-height: 126px;
   --section-padding-x: clamp(24px, 13vw, 250px);

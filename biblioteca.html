@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca — IDAP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/biblioteca.css">
+</head>
+<body>
+  <div class="site">
+
+    <!-- Navigation (mesmo header da Home) -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo" aria-label="IDAP — Página inicial">
+          <img src="assets/icons/Vector%20(1).png" alt="IDAP" width="121" height="47">
+        </a>
+        <span class="nav__divider" aria-hidden="true"></span>
+        <nav class="nav__links" aria-label="Menu principal">
+          <a href="index.html#instituto" class="nav__link">O instituto</a>
+          <a href="index.html#atuacao" class="nav__link">Atuação</a>
+          <a href="index.html#tradicao" class="nav__link">Origem</a>
+          <a href="index.html#governança" class="nav__link">Governança</a>
+          <a href="index.html#eventos" class="nav__link">Eventos</a>
+          <a href="index.html#cursos" class="nav__link">Cursos</a>
+          <a href="biblioteca.html" class="nav__link nav__link--active">Biblioteca</a>
+          <a href="index.html#contato" class="nav__link">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="biblio">
+
+      <!-- Hero -->
+      <section class="biblio-hero">
+        <div class="biblio-hero__content">
+          <p class="biblio-hero__label"></p>
+          <h1 class="biblio-hero__title">Biblioteca Editorial</h1>
+          <p class="biblio-hero__desc">O IDAP reúne revistas, artigos, estudos e produções acadêmicas voltadas ao desenvolvimento do Direito Administrativo e à difusão do conhecimento jurídico especializado.</p>
+        </div>
+      </section>
+
+      <!-- Barra de busca e filtros -->
+      <section class="biblio-filter">
+        <div class="biblio-filter__inner">
+          <div class="biblio-search">
+            <svg class="biblio-search__icon" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M12 12L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <input type="search" class="biblio-search__field" placeholder="Pesquisar por título, autor ou tema..." aria-label="Pesquisar no acervo">
+          </div>
+          <div class="biblio-chips">
+            <button type="button" class="biblio-chip biblio-chip--active">Todos</button>
+            <button type="button" class="biblio-chip">Livros</button>
+            <button type="button" class="biblio-chip">Artigos</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Destaques Editoriais -->
+      <section class="biblio-featured">
+        <div class="biblio-featured__inner">
+          <div class="biblio-section-head">
+            <h2 class="biblio-section-title">Destaques Editoriais</h2>
+            <span class="biblio-divider" aria-hidden="true"></span>
+          </div>
+
+          <div class="biblio-featured__grid">
+            <article class="feature-card">
+              <div class="feature-card__media">
+                <img class="feature-card__cover" src="assets/images/introdução.livro.1.png" alt="Introdução ao Estudo do Direito">
+                <div class="feature-card__overlay"><span class="feature-card__overlay-btn">Ver detalhes</span></div>
+              </div>
+              <div class="feature-card__body">
+                <p class="feature-card__category">Livro</p>
+                <h3 class="feature-card__title">Introdução ao Estudo do Direito</h3>
+                <p class="feature-card__desc">"Introdução ao Estudo do Direito", de André Luiz Freire, em sua 1ª edição, apresenta os fundamentos essenciais para a compreensão do Direito.</p>
+                <div class="feature-card__actions">
+                  <a href="#" class="biblio-btn biblio-btn--primary">Acessar</a>
+                  <a href="#" class="biblio-btn biblio-btn--icon" aria-label="Abrir publicação">
+                    <img src="assets/images/Container%20(4).png" alt="" width="16" height="16" aria-hidden="true">
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__media">
+                <img class="feature-card__cover" src="assets/images/lava.livro.png" alt="Lava a jato">
+                <div class="feature-card__overlay"><span class="feature-card__overlay-btn">Ver mais</span></div>
+              </div>
+              <div class="feature-card__body">
+                <p class="feature-card__category">Livro</p>
+                <h3 class="feature-card__title">Lava a jato: o interesse público entre punitivismo e desgovernança</h3>
+                <p class="feature-card__desc">Aquilo que a Lava a Jato buscou combater.</p>
+                <div class="feature-card__actions">
+                  <a href="#" class="biblio-btn biblio-btn--primary">Acessar</a>
+                  <a href="#" class="biblio-btn biblio-btn--icon" aria-label="Abrir publicação">
+                    <img src="assets/images/Container%20(4).png" alt="" width="16" height="16" aria-hidden="true">
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Acervo completo -->
+      <section class="biblio-grid-section">
+        <div class="biblio-grid-section__inner">
+          <div class="biblio-section-head biblio-section-head--between">
+            <h2 class="biblio-section-title">Recentes</h2>
+            <div class="biblio-sort">
+              <span class="biblio-sort__label">Ordenar por</span>
+              <select class="biblio-sort__select" aria-label="Ordenar publicações">
+                <option>Mais recentes</option>
+                <option>Mais antigos</option>
+                <option>Título (A–Z)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="biblio-grid">
+            <article class="pub-card">
+              <div class="pub-card__media">
+                <img class="pub-card__cover" src="assets/images/Container.png" alt="Contratos de Longo Prazo e Equilíbrio Econômico">
+                <div class="pub-card__overlay">
+                  <p class="pub-card__overlay-cat">Artigos Científicos</p>
+                  <p class="pub-card__overlay-desc">Análise dos contratos de longo prazo e a manutenção do equilíbrio econômico-financeiro.</p>
+                  <a href="#" class="pub-card__overlay-btn">Ler resumo</a>
+                </div>
+              </div>
+              <p class="pub-card__category">Artigos Científicos</p>
+              <h4 class="pub-card__title">Contratos de Longo Prazo e Equilíbrio Econômico</h4>
+              <p class="pub-card__author">Dr. André Luiz Freire</p>
+            </article>
+
+            <article class="pub-card">
+              <div class="pub-card__media">
+                <img class="pub-card__cover" src="assets/images/Container (1).png" alt="Infraestrutura e Meio Ambiente: Dilemas Atuais">
+                <div class="pub-card__overlay">
+                  <p class="pub-card__overlay-cat">Revistas RTDP</p>
+                  <p class="pub-card__overlay-desc">Dilemas atuais na intersecção entre infraestrutura e proteção ambiental.</p>
+                  <a href="#" class="pub-card__overlay-btn">Ler resumo</a>
+                </div>
+              </div>
+              <p class="pub-card__category">Revistas RTDP</p>
+              <h4 class="pub-card__title">Infraestrutura e Meio Ambiente: Dilemas Atuais</h4>
+              <p class="pub-card__author">Conselho Editorial IDAP</p>
+            </article>
+
+            <article class="pub-card">
+              <div class="pub-card__media">
+                <img class="pub-card__cover" src="assets/images/Container (2).png" alt="Princípios da Eficiência na Administração Indireta">
+                <div class="pub-card__overlay">
+                  <p class="pub-card__overlay-cat">Publicações de Associados</p>
+                  <p class="pub-card__overlay-desc">Reflexões sobre os princípios da eficiência aplicados à administração indireta.</p>
+                  <a href="#" class="pub-card__overlay-btn">Ler resumo</a>
+                </div>
+              </div>
+              <p class="pub-card__category">Publicações de Associados</p>
+              <h4 class="pub-card__title">Princípios da Eficiência na Administração Indireta</h4>
+              <p class="pub-card__author">Dra. Fernanda Ghiuro</p>
+            </article>
+
+            <article class="pub-card">
+              <div class="pub-card__media">
+                <img class="pub-card__cover" src="assets/images/Container (3).png" alt="Tratado de Direito Administrativo Aplicado">
+                <div class="pub-card__overlay">
+                  <p class="pub-card__overlay-cat">Livros e Capítulos</p>
+                  <p class="pub-card__overlay-desc">Uma obra de referência sobre a aplicação prática do Direito Administrativo.</p>
+                  <a href="#" class="pub-card__overlay-btn">Ler resumo</a>
+                </div>
+              </div>
+              <p class="pub-card__category">Livros e Capítulos</p>
+              <h4 class="pub-card__title">Tratado de Direito Administrativo Aplicado</h4>
+              <p class="pub-card__author">Prof. Augusto Neves</p>
+            </article>
+          </div>
+
+          <nav class="biblio-pagination" aria-label="Paginação do acervo">
+            <button type="button" class="biblio-page biblio-page--nav" aria-label="Página anterior">
+              <svg width="8" height="12" viewBox="0 0 8 12" fill="none" aria-hidden="true"><path d="M7 1L2 6l5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="biblio-page biblio-page--active" aria-current="page">1</button>
+            <button type="button" class="biblio-page">2</button>
+            <button type="button" class="biblio-page">3</button>
+            <span class="biblio-page__dots">…</span>
+            <button type="button" class="biblio-page">12</button>
+            <button type="button" class="biblio-page biblio-page--nav" aria-label="Próxima página">
+              <svg width="8" height="12" viewBox="0 0 8 12" fill="none" aria-hidden="true"><path d="M1 1l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </nav>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="#" class="footer__logo" aria-label="IDAP">
+              <img src="assets/icons/logoidaprodape.svg" alt="IDAP" width="160" height="153">
+            </a>
+          </div>
+          <div>
+            <h3 class="footer__heading">Instituto</h3>
+            <nav class="footer__nav" aria-label="Links do instituto">
+              <a href="#atuacao" class="footer__link">Atuação</a>
+              <a href="#tradicao" class="footer__link">Origem</a>
+              <a href="#equipe" class="footer__link">Equipe</a>
+            </nav>
+          </div>
+          <div>
+            <nav class="footer__nav" aria-label="Links de conteúdo">
+              <a href="#eventos" class="footer__link">Eventos</a>
+              <a href="#cursos" class="footer__link">Cursos</a>
+              <a href="#publicacoes" class="footer__link">Biblioteca</a>
+              <a href="#contato" class="footer__link">Contato</a>
+            </nav>
+          </div>
+        </div>
+        <p class="footer__copyright">© 2026 Instituto de Direito Administrativo Paulista.</p>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
