@@ -1,0 +1,16 @@
+node_modules
+**/node_modules
+**/dist
+.git
+.cursor
+.DS_Store
+*.log
+.env
+cms/server/.env
+**/*.sqlite
+**/*.sqlite-journal
+cms/data
+cms/server/uploads/*
+!cms/server/uploads/.gitkeep
+debug-*.log
+playwright*

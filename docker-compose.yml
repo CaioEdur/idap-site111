@@ -1,0 +1,24 @@
+services:
+  idap:
+    build: .
+    container_name: idap-site
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: file:/app/cms/data/idap-cms.sqlite
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production}
+      JWT_EXPIRES_IN: ${JWT_EXPIRES_IN:-7d}
+      CMS_ADMIN_EMAIL: ${CMS_ADMIN_EMAIL:-admin@idap.local}
+      CMS_ADMIN_PASSWORD: ${CMS_ADMIN_PASSWORD:-admin123456}
+      CMS_ADMIN_NAME: ${CMS_ADMIN_NAME:-Administrador IDAP}
+      ADMIN_ORIGIN: ${ADMIN_ORIGIN:-http://localhost:3000}
+    volumes:
+      - idap_cms_data:/app/cms/data
+      - idap_cms_uploads:/app/cms/server/uploads
+    restart: unless-stopped
+
+volumes:
+  idap_cms_data:
+  idap_cms_uploads:

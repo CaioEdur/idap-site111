@@ -82,3 +82,22 @@ Defina `CMS_ADMIN_*` no `.env` **antes** do seed para personalizar o primeiro ad
 - `css/*`, `js/main.js`, `assets/*`
 - Nenhuma API ou DB legado (não existiam)
 - Novas estruturas apenas em `cms/` + SQLite em `cms/data/`
+
+## Docker
+
+```bash
+docker compose up -d --build
+```
+
+- Site: http://localhost:3000/
+- Admin: http://localhost:3000/admin/
+- CMS: http://localhost:3000/admin/cms
+
+Credenciais iniciais: variáveis `CMS_ADMIN_*` no `docker-compose.yml` ou `.env` (só aplicadas se ainda não houver usuários).
+
+```bash
+docker compose logs -f
+docker compose down
+```
+
+Volumes: `idap_cms_data` (SQLite) e `idap_cms_uploads` (mídia).

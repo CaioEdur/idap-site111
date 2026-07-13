@@ -16,7 +16,11 @@
     "db:migrate": "npm run db:push -w @idap/cms-server",
     "db:seed": "npm run db:seed -w @idap/cms-server",
     "db:generate": "npm run db:generate -w @idap/cms-server",
-    "serve:static": "npx serve ."
+    "serve:static": "npx serve .",
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f"
   },
   "keywords": [],
   "author": "",
