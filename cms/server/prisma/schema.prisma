@@ -1,0 +1,100 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  role         String   @default("admin")
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  pages         Page[]
+  assets        Asset[]
+  pageVersions  PageVersion[]
+
+  @@map("users")
+}
+
+model Template {
+  id           String   @id @default(cuid())
+  name         String
+  slug         String   @unique
+  description  String   @default("")
+  grapesjsJson String   @default("{}") @map("grapesjs_json")
+  html         String   @default("")
+  css          String   @default("")
+  thumbnail    String?
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  pages Page[]
+
+  @@map("templates")
+}
+
+model Page {
+  id               String    @id @default(cuid())
+  title            String
+  slug             String    @unique
+  status           String    @default("draft")
+  seoTitle         String?   @map("seo_title")
+  metaDescription  String?   @map("meta_description")
+  ogTitle          String?   @map("og_title")
+  ogDescription    String?   @map("og_description")
+  ogImage          String?   @map("og_image")
+  keywords         String?
+  grapesjsJson     String    @default("{}") @map("grapesjs_json")
+  html             String    @default("")
+  css              String    @default("")
+  templateId       String?   @map("template_id")
+  createdById      String?   @map("created_by")
+  createdAt        DateTime  @default(now()) @map("created_at")
+  updatedAt        DateTime  @updatedAt @map("updated_at")
+  publishedAt      DateTime? @map("published_at")
+
+  template Template?     @relation(fields: [templateId], references: [id], onDelete: SetNull)
+  createdBy User?        @relation(fields: [createdById], references: [id], onDelete: SetNull)
+  versions PageVersion[]
+
+  @@map("pages")
+}
+
+model PageVersion {
+  id           String   @id @default(cuid())
+  pageId       String   @map("page_id")
+  grapesjsJson String   @map("grapesjs_json")
+  html         String
+  css          String
+  createdById  String?  @map("created_by")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  page      Page  @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  createdBy User? @relation(fields: [createdById], references: [id], onDelete: SetNull)
+
+  @@map("page_versions")
+}
+
+model Asset {
+  id           String   @id @default(cuid())
+  filename     String
+  originalName String   @map("original_name")
+  mimeType     String   @map("mime_type")
+  size         Int
+  folder       String   @default("/")
+  path         String
+  createdById  String?  @map("created_by")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  createdBy User? @relation(fields: [createdById], references: [id], onDelete: SetNull)
+
+  @@map("assets")
+}

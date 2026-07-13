@@ -1,14 +1,27 @@
 {
-  "name": "idap-site111-main",
+  "name": "idap-site",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "IDAP institutional site + isolated GrapesJS CMS",
+  "workspaces": [
+    "cms/server",
+    "cms/admin"
+  ],
   "scripts": {
-    "dev": "npx serve .",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "npm run dev -w @idap/cms-server",
+    "dev:admin": "npm run dev -w @idap/cms-admin",
+    "dev:all": "concurrently \"npm run dev -w @idap/cms-server\" \"npm run dev -w @idap/cms-admin\"",
+    "build": "npm run build -w @idap/cms-admin && npm run build -w @idap/cms-server",
+    "start": "npm run start -w @idap/cms-server",
+    "db:migrate": "npm run db:push -w @idap/cms-server",
+    "db:seed": "npm run db:seed -w @idap/cms-server",
+    "db:generate": "npm run db:generate -w @idap/cms-server",
+    "serve:static": "npx serve ."
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
 }

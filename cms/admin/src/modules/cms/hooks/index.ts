@@ -1,0 +1,2 @@
+/** Shared CMS hooks */
+export {};
