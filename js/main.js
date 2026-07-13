@@ -5,6 +5,9 @@
   const navLinks = document.querySelectorAll(".nav__link");
   const sections = document.querySelectorAll("section[id]");
 
+  // ASCII-safe class prefix for "governan?a" (avoids encoding issues)
+  const GOV = "governan\u00E7a";
+
   // Sticky nav shadow on scroll
   window.addEventListener("scroll", function () {
     if (window.scrollY > 10) {
@@ -89,18 +92,19 @@
     });
   });
 
-  // Governança — seletor de gestão e troca de carrossel
-  const governancaSection = document.querySelector(".governança");
+  // Governanca ? seletor de gestao e troca de carrossel
+  const governancaSection = document.querySelector("." + GOV);
   if (governancaSection) {
-    const selector = governancaSection.querySelector(".governança__selector");
-    const toggle = governancaSection.querySelector(".governança__selector-toggle");
-    const menu = governancaSection.querySelector(".governança__selector-menu");
-    const label = governancaSection.querySelector(".governança__selector-label");
-    const options = governancaSection.querySelectorAll(".governança__selector-option");
+    const selector = governancaSection.querySelector("." + GOV + "__selector");
+    const toggle = governancaSection.querySelector("." + GOV + "__selector-toggle");
+    const menu = governancaSection.querySelector("." + GOV + "__selector-menu");
+    const label = governancaSection.querySelector("." + GOV + "__selector-label");
+    const options = governancaSection.querySelectorAll("." + GOV + "__selector-option");
     const transitionMs = 350;
 
     function closeMenu() {
-      selector.classList.remove("governança__selector--open");
+      if (!selector || !toggle || !menu) return;
+      selector.classList.remove(GOV + "__selector--open");
       toggle.setAttribute("aria-expanded", "false");
       setTimeout(function () {
         menu.hidden = true;
@@ -108,16 +112,21 @@
     }
 
     function openMenu() {
+      if (!selector || !toggle || !menu) return;
       menu.hidden = false;
       toggle.setAttribute("aria-expanded", "true");
       requestAnimationFrame(function () {
-        selector.classList.add("governança__selector--open");
+        selector.classList.add(GOV + "__selector--open");
       });
     }
 
     function switchGestao(gestao, optionEl) {
-      const currentActive = governancaSection.querySelector(".governança__carousel-panel--active");
-      const targetPanel = governancaSection.querySelector('[data-gestao-panel="' + gestao + '"]');
+      const currentActive = governancaSection.querySelector(
+        "." + GOV + "__carousel-panel--active"
+      );
+      const targetPanel = governancaSection.querySelector(
+        '[data-gestao-panel="' + gestao + '"]'
+      );
 
       if (!targetPanel || targetPanel === currentActive) {
         closeMenu();
@@ -125,41 +134,43 @@
       }
 
       options.forEach(function (opt) {
-        opt.classList.remove("governança__selector-option--active");
+        opt.classList.remove(GOV + "__selector-option--active");
         opt.setAttribute("aria-selected", "false");
       });
-      optionEl.classList.add("governança__selector-option--active");
+      optionEl.classList.add(GOV + "__selector-option--active");
       optionEl.setAttribute("aria-selected", "true");
-      label.textContent = optionEl.textContent.trim();
+      if (label) label.textContent = optionEl.textContent.trim();
 
       if (currentActive) {
-        currentActive.classList.add("governança__carousel-panel--leaving");
-        currentActive.classList.remove("governança__carousel-panel--active");
+        currentActive.classList.add(GOV + "__carousel-panel--leaving");
+        currentActive.classList.remove(GOV + "__carousel-panel--active");
         currentActive.setAttribute("aria-hidden", "true");
         currentActive.setAttribute("inert", "");
       }
 
-      targetPanel.classList.add("governança__carousel-panel--active");
+      targetPanel.classList.add(GOV + "__carousel-panel--active");
       targetPanel.setAttribute("aria-hidden", "false");
       targetPanel.removeAttribute("inert");
 
       setTimeout(function () {
         if (currentActive) {
-          currentActive.classList.remove("governança__carousel-panel--leaving");
+          currentActive.classList.remove(GOV + "__carousel-panel--leaving");
         }
       }, transitionMs);
 
       closeMenu();
     }
 
-    toggle.addEventListener("click", function (e) {
-      e.stopPropagation();
-      if (selector.classList.contains("governança__selector--open")) {
-        closeMenu();
-      } else {
-        openMenu();
-      }
-    });
+    if (toggle && selector) {
+      toggle.addEventListener("click", function (e) {
+        e.stopPropagation();
+        if (selector.classList.contains(GOV + "__selector--open")) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
+    }
 
     options.forEach(function (option) {
       option.addEventListener("click", function () {
@@ -168,7 +179,7 @@
     });
 
     document.addEventListener("click", function (e) {
-      if (!selector.contains(e.target)) {
+      if (selector && !selector.contains(e.target)) {
         closeMenu();
       }
     });
@@ -177,6 +188,24 @@
       if (e.key === "Escape") {
         closeMenu();
       }
+    });
+
+    // Expansao independente dos team cards
+    governancaSection.querySelectorAll(".team-card__arrow").forEach(function (arrow) {
+      arrow.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const card = arrow.closest(".team-card");
+        if (!card) return;
+
+        const isExpanded = card.classList.toggle("team-card--expanded");
+        arrow.setAttribute("aria-expanded", isExpanded ? "true" : "false");
+        arrow.setAttribute(
+          "aria-label",
+          isExpanded ? "Recolher biografia" : "Expandir biografia"
+        );
+      });
     });
   }
 

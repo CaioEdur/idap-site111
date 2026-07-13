@@ -222,19 +222,47 @@
   font-size: 14px;
   line-height: 21px;
   color: var(--color-text);
+  display: none;
 }
 
 .team-card__arrow {
+  position: relative;
   flex-shrink: 0;
+  box-sizing: content-box;
   width: 7px;
   height: 15px;
+  margin: 0;
+  padding: 0;
+  border: none;
   border-right: 2px solid var(--color-black);
   border-bottom: 2px solid var(--color-black);
+  background: transparent;
+  cursor: pointer;
   transform: rotate(45deg);
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.team-card__arrow::after {
+  content: "";
+  position: absolute;
+  inset: -12px;
+}
+
+.team-card .link-cta {
+  display: none;
 }
 
 .team-card--expanded {
   flex: 0 0 260px;
+}
+
+.team-card--expanded .team-card__bio {
+  display: block;
+}
+
+.team-card--expanded .link-cta {
+  display: inline-flex;
 }
 
 /* ── Form ── */

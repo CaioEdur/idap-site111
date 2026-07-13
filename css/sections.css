@@ -291,7 +291,7 @@
   /* LARGURA: width(valor) — ex: 120%, 400px, auto */
   /* ESCALA: scale(valor) — >1 amplia, <1 reduz */
   transform: translateX(-300px) scale(1);
-  width: 818.3333px;
+  width: 815.3333px;
 }
 
 .atuacao-card--5 {
