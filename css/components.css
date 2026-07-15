@@ -153,15 +153,26 @@
 }
 
 .link-text {
+  display: inline-block;
   font-weight: 600;
   font-size: 16px;
   line-height: 24px;
   text-transform: uppercase;
   color: var(--color-green-dark);
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.link-text:hover {
+  color: var(--color-accent-yellow);
 }
 
 .link-text--light {
   color: var(--color-cream);
+}
+
+.link-text--light:hover {
+  color: var(--color-accent-yellow);
 }
 
 /* ── Carousel ── */
